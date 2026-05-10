@@ -1,0 +1,11 @@
+a={9,5,4,7,3,2}
+print(a)
+b={"Saad",1,2.5,(1,2,3,4)}
+print(b)
+c={1,2,3,4,3,2}
+print(c)
+d=set([1,2,3,2])
+print(d)
+e=set([0,1,3,4,5])
+e.pop()
+print(e)
